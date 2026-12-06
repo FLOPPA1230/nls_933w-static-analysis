@@ -1,0 +1,87 @@
+            ;-- eip:
+┌ 157: entry0 (int32_t arg_8h, uint32_t arg_ch, int32_t arg_10h);
+│ `- args(sp[0x4..0xc])
+│           0x10001dce      55             push ebp
+│           0x10001dcf      8bec           mov ebp, esp
+│           0x10001dd1      53             push ebx
+│           0x10001dd2      8b5d08         mov ebx, dword [arg_8h]
+│           0x10001dd5      56             push esi
+│           0x10001dd6      8b750c         mov esi, dword [arg_ch]
+│           0x10001dd9      57             push edi
+│           0x10001dda      8b7d10         mov edi, dword [arg_10h]
+│           0x10001ddd      85f6           test esi, esi
+│       ┌─< 0x10001ddf      7509           jne 0x10001dea
+│       │   0x10001de1      833ddcf602..   cmp dword [0x1002f6dc], 0   ; [0x1002f6dc:4]=0
+│      ┌──< 0x10001de8      eb26           jmp 0x10001e10
+│      ││   ; CODE XREF from entry0 @ 0x10001ddf(x)
+│      │└─> 0x10001dea      83fe01         cmp esi, 1                  ; 1
+│      │┌─< 0x10001ded      7405           je 0x10001df4
+│      ││   0x10001def      83fe02         cmp esi, 2                  ; 2
+│     ┌───< 0x10001df2      7522           jne 0x10001e16
+│     │││   ; CODE XREF from entry0 @ 0x10001ded(x)
+│     ││└─> 0x10001df4      a154f70210     mov eax, dword [0x1002f754] ; [0x1002f754:4]=0
+│     ││    0x10001df9      85c0           test eax, eax
+│     ││┌─< 0x10001dfb      7409           je 0x10001e06
+│     │││   0x10001dfd      57             push edi
+│     │││   0x10001dfe      56             push esi
+│     │││   0x10001dff      53             push ebx
+│     │││   0x10001e00      ffd0           call eax
+│     │││   0x10001e02      85c0           test eax, eax
+│    ┌────< 0x10001e04      740c           je 0x10001e12
+│    ││││   ; CODE XREF from entry0 @ 0x10001dfb(x)
+│    │││└─> 0x10001e06      57             push edi
+│    │││    0x10001e07      56             push esi
+│    │││    0x10001e08      53             push ebx                    ; int32_t arg_8h
+│    │││    0x10001e09      e815ffffff     call fcn.10001d23
+│    │││    0x10001e0e      85c0           test eax, eax
+│    │││    ; CODE XREF from entry0 @ 0x10001de8(x)
+│    ││└┌─< 0x10001e10      7504           jne 0x10001e16
+│    ││ │   ; CODE XREF from entry0 @ 0x10001e04(x)
+│    └────> 0x10001e12      33c0           xor eax, eax
+│     │┌──< 0x10001e14      eb4e           jmp 0x10001e64
+│     │││   ; CODE XREFS from entry0 @ 0x10001df2(x), 0x10001e10(x)
+│     └─└─> 0x10001e16      57             push edi
+│      │    0x10001e17      56             push esi                    ; int32_t arg_8h
+│      │    0x10001e18      53             push ebx                    ; int32_t arg_4h
+│      │    0x10001e19      e846f6ffff     call fcn.10001464
+│      │    0x10001e1e      83fe01         cmp esi, 1                  ; 1
+│      │    0x10001e21      89450c         mov dword [arg_ch], eax
+│      │┌─< 0x10001e24      750c           jne 0x10001e32
+│      ││   0x10001e26      85c0           test eax, eax
+│     ┌───< 0x10001e28      7537           jne 0x10001e61
+│     │││   0x10001e2a      57             push edi
+│     │││   0x10001e2b      50             push eax
+│     │││   0x10001e2c      53             push ebx                    ; int32_t arg_8h
+│     │││   0x10001e2d      e8f1feffff     call fcn.10001d23
+│     │││   ; CODE XREF from entry0 @ 0x10001e24(x)
+│     ││└─> 0x10001e32      85f6           test esi, esi
+│     ││┌─< 0x10001e34      7405           je 0x10001e3b
+│     │││   0x10001e36      83fe03         cmp esi, 3                  ; 3
+│    ┌────< 0x10001e39      7526           jne 0x10001e61
+│    ││││   ; CODE XREF from entry0 @ 0x10001e34(x)
+│    │││└─> 0x10001e3b      57             push edi
+│    │││    0x10001e3c      56             push esi
+│    │││    0x10001e3d      53             push ebx                    ; int32_t arg_8h
+│    │││    0x10001e3e      e8e0feffff     call fcn.10001d23
+│    │││    0x10001e43      85c0           test eax, eax
+│    │││┌─< 0x10001e45      7503           jne 0x10001e4a
+│    ││││   0x10001e47      21450c         and dword [arg_ch], eax
+│    ││││   ; CODE XREF from entry0 @ 0x10001e45(x)
+│    │││└─> 0x10001e4a      837d0c00       cmp dword [arg_ch], 0
+│    │││┌─< 0x10001e4e      7411           je 0x10001e61
+│    ││││   0x10001e50      a154f70210     mov eax, dword [0x1002f754] ; [0x1002f754:4]=0
+│    ││││   0x10001e55      85c0           test eax, eax
+│   ┌─────< 0x10001e57      7408           je 0x10001e61
+│   │││││   0x10001e59      57             push edi
+│   │││││   0x10001e5a      56             push esi
+│   │││││   0x10001e5b      53             push ebx
+│   │││││   0x10001e5c      ffd0           call eax
+│   │││││   0x10001e5e      89450c         mov dword [arg_ch], eax
+│   │││││   ; CODE XREFS from entry0 @ 0x10001e28(x), 0x10001e39(x), 0x10001e4e(x), 0x10001e57(x)
+│   └└└─└─> 0x10001e61      8b450c         mov eax, dword [arg_ch]
+│      │    ; CODE XREF from entry0 @ 0x10001e14(x)
+│      └──> 0x10001e64      5f             pop edi
+│           0x10001e65      5e             pop esi
+│           0x10001e66      5b             pop ebx
+│           0x10001e67      5d             pop ebp
+└           0x10001e68      c20c00         ret 0xc

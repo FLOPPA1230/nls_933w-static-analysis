@@ -1,0 +1,7 @@
+nth paddr      vaddr      bind   type size lib          name      demangled
+―――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――
+1   0x000007f4 0x100013f4 GLOBAL FUNC 0    nls_933w.dll Ordinal_1
+1   0x000007dd 0x100013dd GLOBAL FUNC 0    nls_933w.dll Ordinal_2
+1   0x000007f0 0x100013f0 GLOBAL FUNC 0    nls_933w.dll Ordinal_3
+1   0x00000808 0x10001408 GLOBAL FUNC 0    nls_933w.dll Ordinal_4
+1   0x00000825 0x10001425 GLOBAL FUNC 0    nls_933w.dll Ordinal_5

@@ -1,0 +1,42 @@
+fd       3
+file     ../nls_933w.dll
+size     0x33e00
+humansz  207.5K
+mode     r-x
+format   pe
+iorw     false
+block    0x100
+type     DLL (Dynamic Link Library)
+arch     x86
+baddr    0x10000000
+binsz    212480
+bintype  pe
+bits     32
+canary   true
+injprot  false
+retguard false
+class    PE32
+cmp.csum 0x000369ba
+compiled Tue Jun 15 16:23:37 2010
+crypto   false
+endian   little
+havecode true
+hdr.csum 0x00000000
+laddr    0x0
+lang     msvc
+linenum  true
+lsyms    true
+machine  i386
+nx       false
+os       windows
+overlay  false
+cc       cdecl
+pic      false
+relocs   false
+signed   false
+sanitize false
+static   false
+stripped false
+uncaps   false
+subsys   Windows GUI
+va       true
